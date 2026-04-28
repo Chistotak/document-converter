@@ -1,0 +1,8 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Local artifacts
+output/
+*.md.bak

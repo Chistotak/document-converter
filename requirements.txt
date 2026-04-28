@@ -1,0 +1,9 @@
+pdfplumber
+python-docx
+pywin32
+openpyxl
+xlrd
+striprtf
+fastapi
+uvicorn
+pytest
